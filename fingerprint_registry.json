@@ -1,0 +1,2000 @@
+{
+  "c40857bf79be": {
+    "payload": {
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-07T06:59:47.464965+00:00",
+      "raw_sha256": "c40857bf79be2ae780f379470a3b63ad4c98fd851275d108acd760dad75dd00f",
+      "content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3"
+        },
+        {
+          "page": 2,
+          "text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c"
+        }
+      ]
+    },
+    "signature_hex": "304402203e9f792800128c57c209d590daeca76aab2efd2e3f414dc8499c6f0436f05b2f02201aa486caedfa464381d4755c738d617285a002b487fd9a79896bad0eecdde4a7",
+    "algorithm": "SHA256 + ECDSA-SECP256K1"
+  },
+  "cd9982e9c107": {
+    "payload": {
+      "filename": "Sample Document.pdf",
+      "issued_at_utc": "2026-12-07T08:49:04.583406+00:00",
+      "raw_sha256": "cd9982e9c1073324172e0e60bb5f265f1237c0e73980438a1ad84d895a52c244",
+      "content_sha256": "b6fa93a2bfd8f3c0e21353e6e4ad06e2f79a546d171579d914d9ee42f9fbeb82",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "text_sha256": "b6fa93a2bfd8f3c0e21353e6e4ad06e2f79a546d171579d914d9ee42f9fbeb82"
+        }
+      ]
+    },
+    "signature_hex": "3045022100d325e4da7d8656859c575a7acf8df680b1c9a3d50dc2b9eb6be85e8aca868aff02204485b62fc0557c5880ddbd051784465aa1ddd3b75320f34cfa5477ba6311a030",
+    "algorithm": "SHA256 + ECDSA-SECP256K1"
+  },
+  "7297642b156c": {
+    "payload": {
+      "filename": "original.pdf",
+      "issued_at_utc": "2026-12-07T08:43:36.074791+00:00",
+      "raw_sha256": "7297642b156cc473702f22259ef9e0e5e6ff50a5c6dcac762b6c61e667caf3e7",
+      "content_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "text_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea"
+        }
+      ]
+    },
+    "signature_hex": "304402204e6f41a91e3a9ea209defd33e324134d115e942b5ad3a4d695608dc7ce2b33db022048dd4f7af1358b99313bf1f8aa710fd0ad791c046a707e793f8b6e1c16d3e45a",
+    "algorithm": "SHA256 + ECDSA-SECP256K1"
+  },
+  "af511a0b-7bc": {
+    "payload": {
+      "doc_uuid": "af511a0b-7bc4-475e-97ba-cd3e449d5bae",
+      "filename": "original.pdf",
+      "issued_at_utc": "2026-12-07T09:52:09.021714+00:00",
+      "raw_sha256": "7297642b156cc473702f22259ef9e0e5e6ff50a5c6dcac762b6c61e667caf3e7",
+      "byte_length": 1740,
+      "eof_count": 1,
+      "chunk_merkle_root": "7297642b156cc473702f22259ef9e0e5e6ff50a5c6dcac762b6c61e667caf3e7",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "7297642b156cc473702f22259ef9e0e5e6ff50a5c6dcac762b6c61e667caf3e7"
+      ],
+      "page_merkle_root": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "geometry_merkle_root": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+      "font_merkle_root": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+      "exact_content_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "norm_content_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+          "norm_text_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+          "geometry_sha256": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+          "stream_sha256": "ea5dd7614eedbd6fda5ac1337b0ce26f64617559422578496c95713e1e8256b1",
+          "font_sha256": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:/WinAnsiEncoding",
+            "/F2:/Helvetica-Bold:/Type1:/WinAnsiEncoding"
+          ],
+          "widgets": [],
+          "exact_text": "Payment Authorization\nDocument ID: DOC-2026-0001\nDate: 2026-12-07\nPayee: Acme Supplies Ltd\nAmount: USD 1,000.00\nApproved by: Finance Department\nThis document is a test fixture for SHA-256 integrity checks."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "304402204749b91dcb32299aaf249695b9f1d1e00b9c532123d2a0eff376f66fcafa201102206e947c738bb9f7908d77a0f75b353d5730e116eb0ea96688e0b649a15f51ce46",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "e8fed324-3b5": {
+    "payload": {
+      "doc_uuid": "e8fed324-3b58-49f7-aab5-b4dcd5530cd9",
+      "filename": "Recipient_Alice_original.pdf",
+      "issued_at_utc": "2026-12-07T09:53:16.088433+00:00",
+      "raw_sha256": "b60d3020fe2a54e47a1e4474e373a7801a54f2dd38f540dc126e54c1d89256ea",
+      "byte_length": 1724,
+      "eof_count": 1,
+      "chunk_merkle_root": "b60d3020fe2a54e47a1e4474e373a7801a54f2dd38f540dc126e54c1d89256ea",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "b60d3020fe2a54e47a1e4474e373a7801a54f2dd38f540dc126e54c1d89256ea"
+      ],
+      "page_merkle_root": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "geometry_merkle_root": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+      "font_merkle_root": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+      "exact_content_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "norm_content_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+          "norm_text_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+          "geometry_sha256": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+          "stream_sha256": "ea5dd7614eedbd6fda5ac1337b0ce26f64617559422578496c95713e1e8256b1",
+          "font_sha256": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:/WinAnsiEncoding",
+            "/F2:/Helvetica-Bold:/Type1:/WinAnsiEncoding"
+          ],
+          "widgets": [],
+          "exact_text": "Payment Authorization\nDocument ID: DOC-2026-0001\nDate: 2026-12-07\nPayee: Acme Supplies Ltd\nAmount: USD 1,000.00\nApproved by: Finance Department\nThis document is a test fixture for SHA-256 integrity checks."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T09:53:16.086018+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "fd7eab13-f649-4279-8ebd-2ffd116e345a",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "66810b80915a234c61165c8d968fbbaa8d5f8c14e6c7e1b3a03d6f57ddb270b8",
+        "micro_kerning_shift_mm": 0.02,
+        "dispatched_at_utc": "2026-12-07T09:53:16.086018+00:00",
+        "expires_at_utc": "2026-12-08T09:53:16.086018+00:00"
+      }
+    },
+    "signature_hex": "304402202a7539333b262663aec65e8ce457cca8fdd202a68d7e406333072a320c0eec6902202de2cd6dc02e04fb620b3f3cc8caec543f60c7e640e54c695e22bdc3da096137",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "c3070ef2-f46": {
+    "payload": {
+      "doc_uuid": "c3070ef2-f469-4313-b2f8-e97e9cff33c7",
+      "filename": "Recipient_Bob_original.pdf",
+      "issued_at_utc": "2026-12-07T09:53:16.096807+00:00",
+      "raw_sha256": "239ecfeda410fa47b5039e4e75dce6343f04fd6d027c112008f1a304275f22c5",
+      "byte_length": 1724,
+      "eof_count": 1,
+      "chunk_merkle_root": "239ecfeda410fa47b5039e4e75dce6343f04fd6d027c112008f1a304275f22c5",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "239ecfeda410fa47b5039e4e75dce6343f04fd6d027c112008f1a304275f22c5"
+      ],
+      "page_merkle_root": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "geometry_merkle_root": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+      "font_merkle_root": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+      "exact_content_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+      "norm_content_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+      "page_count": 1,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "5f07972df53906bc599d6a8da4d4892d8bdbfa8aada78f58e1dbf4aa319f6799",
+          "norm_text_sha256": "27d401c753fa83167b8e20c1e0e2c411d35978f3ca8aabfc0cc6280356ded2ea",
+          "geometry_sha256": "3d5caf5240321d4aece340c0a032bc1ee79ffc935acad307f3e2cc68a80836f6",
+          "stream_sha256": "ea5dd7614eedbd6fda5ac1337b0ce26f64617559422578496c95713e1e8256b1",
+          "font_sha256": "2e7c4b7843932f6c156c4ab8cdce78ed868fc4c4cd1a5cdb97534609c780ff6c",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:/WinAnsiEncoding",
+            "/F2:/Helvetica-Bold:/Type1:/WinAnsiEncoding"
+          ],
+          "widgets": [],
+          "exact_text": "Payment Authorization\nDocument ID: DOC-2026-0001\nDate: 2026-12-07\nPayee: Acme Supplies Ltd\nAmount: USD 1,000.00\nApproved by: Finance Department\nThis document is a test fixture for SHA-256 integrity checks."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T09:53:16.095104+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "0a76a338-aebb-4c16-8c80-1da4cfc81886",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "aed59886c96c5cf3849f9ecc7fd7aae3bec380eb6d171cc109383ca05423d837",
+        "micro_kerning_shift_mm": 0.041,
+        "dispatched_at_utc": "2026-12-07T09:53:16.095104+00:00",
+        "expires_at_utc": "2026-12-08T09:53:16.095104+00:00"
+      }
+    },
+    "signature_hex": "30450221009b500f0f676d71e43dc5ddd0510319432c3a82c5f80d8786c6d46fc9325d0e700220653f5823376e90a9a45d498b84a4cb96193616a0f17107316df083db8a488e57",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "7719c8cd-fac": {
+    "payload": {
+      "doc_uuid": "7719c8cd-fac0-4cd5-9948-0a8cf1b74d08",
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-07T09:56:37.846025+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "36c4924151ba0e03136193fb742bd9a820c778f01ab9b5b037a4f75277e94839",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "4a635c964147b5279245d0128eccc664b9b2fb64b4ab81469b90ab0d925bd688",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "30450220594e06ae92f49508e861ece067ff02bfb7cf92b4dd41557c69a745bef1e79ca40221008b6463969edef38667237478badf086afd91619f2c10322998c3b2f0d017ebe7",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "6b774c45-d2f": {
+    "payload": {
+      "doc_uuid": "6b774c45-d2fb-4be0-b88d-e69d872aace5",
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T09:56:40.006936+00:00",
+      "raw_sha256": "c11bd90c79fb5587c7098c930a867ed61bebcfca94ee389f404eba519e4f23ff",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "c11bd90c79fb5587c7098c930a867ed61bebcfca94ee389f404eba519e4f23ff",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "c11bd90c79fb5587c7098c930a867ed61bebcfca94ee389f404eba519e4f23ff"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "811fb30415a89546c07539c23a9baab851ab08df018ea1519a82bae25d6dc700",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "3a2713a3a27f9398e61bd2ebba83fc2cd4a4c674a3e9d1d96ec694dff453b7a8",
+          "stream_sha256": "f0a5b2a02c169175920636d69c139868b55eaa619c75ea890bbbad98bb36b21f",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T09:56:40.004559+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "326383a8-a993-4b22-b0fa-87e8cd24d7b6",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "66810b80915a234c61165c8d968fbbaa8d5f8c14e6c7e1b3a03d6f57ddb270b8",
+        "micro_kerning_shift_mm": 0.02,
+        "dispatched_at_utc": "2026-12-07T09:56:40.004559+00:00",
+        "expires_at_utc": "2026-12-08T09:56:40.004559+00:00"
+      }
+    },
+    "signature_hex": "3044022000adf7fb2aad26ee03ba52a5a0738f9e4eb62aec5480411847ea6d53e87f54be02203d0d6b50a5c9f583daeb56f4bfc288b5df01e7ca261aacbb426604b0ec3f0966",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "f39ccb95-d0f": {
+    "payload": {
+      "doc_uuid": "f39ccb95-d0f0-4f5d-a86c-20350fead953",
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T09:56:40.017331+00:00",
+      "raw_sha256": "64eba5ac22fa11a3d219d4cf29e3cb23b662a16a764b51716e24663247df22b7",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "64eba5ac22fa11a3d219d4cf29e3cb23b662a16a764b51716e24663247df22b7",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "64eba5ac22fa11a3d219d4cf29e3cb23b662a16a764b51716e24663247df22b7"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "5321cf17f8635a16292f809cdf4173bb22418200a26741a18d4bd8991f3aa1c5",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "439c47fda62fd49ec4b731bec6fe775748419c0b9b562032e3d4f2bd30cbb998",
+          "stream_sha256": "f463a49c72fcb8453c09da758afa9383931b599f5819884dd2c085e609314045",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T09:56:40.014746+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "afacf0b3-65e5-4a81-9d83-33b9ada89b6c",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "aed59886c96c5cf3849f9ecc7fd7aae3bec380eb6d171cc109383ca05423d837",
+        "micro_kerning_shift_mm": 0.041,
+        "dispatched_at_utc": "2026-12-07T09:56:40.014746+00:00",
+        "expires_at_utc": "2026-12-08T09:56:40.014746+00:00"
+      }
+    },
+    "signature_hex": "30440220319c6d65dd9aadc4173075a274d1d9b9f534efa8dc970dfc9092a06577dd096f022070094d85db24df2c0f76095505f90a044866f4d7da852b437c71a7dfa32c3456",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "af2d900e-d05": {
+    "payload": {
+      "doc_uuid": "af2d900e-d056-43e2-bf16-bde4e225d9ab",
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:01:24.066705+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "36c4924151ba0e03136193fb742bd9a820c778f01ab9b5b037a4f75277e94839",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "4a635c964147b5279245d0128eccc664b9b2fb64b4ab81469b90ab0d925bd688",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "304502203efe58142159021107029f4bef2fba5d39d7f4ccc633216f4efd9f31db41bac7022100e1dc04a0d1885b6d36079c563c5ff6290148f575bba686a9b84924ef28a9c3e2",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "5419c0f5-66f": {
+    "payload": {
+      "doc_uuid": "5419c0f5-66f2-4668-a900-d101bd1eab74",
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:06:46.857591+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "36c4924151ba0e03136193fb742bd9a820c778f01ab9b5b037a4f75277e94839",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "4a635c964147b5279245d0128eccc664b9b2fb64b4ab81469b90ab0d925bd688",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "3045022100915602d1fab1f41558176e035b06af544358af7a169c20053972bcba8307f289022021b7a0a9158a76b36d1d3a21319c8d0e81582887a2fb67928a5c75b31e650468",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "9e4d2f00-9fa": {
+    "payload": {
+      "doc_uuid": "9e4d2f00-9fa7-4395-977a-61668f1f878b",
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:07:18.095559+00:00",
+      "raw_sha256": "4a4e00db874019e3d21cc34655c98f39a74482811265ae04225154e00b819d17",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "4a4e00db874019e3d21cc34655c98f39a74482811265ae04225154e00b819d17",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "4a4e00db874019e3d21cc34655c98f39a74482811265ae04225154e00b819d17"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "811fb30415a89546c07539c23a9baab851ab08df018ea1519a82bae25d6dc700",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "3a2713a3a27f9398e61bd2ebba83fc2cd4a4c674a3e9d1d96ec694dff453b7a8",
+          "stream_sha256": "f0a5b2a02c169175920636d69c139868b55eaa619c75ea890bbbad98bb36b21f",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T10:07:18.094019+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "2d56fecf-a563-4cf7-8afd-5e3632946919",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "66810b80915a234c61165c8d968fbbaa8d5f8c14e6c7e1b3a03d6f57ddb270b8",
+        "micro_kerning_shift_mm": 0.02,
+        "dispatched_at_utc": "2026-12-07T10:07:18.094019+00:00",
+        "expires_at_utc": "2026-12-08T10:07:18.094019+00:00"
+      }
+    },
+    "signature_hex": "30460221008cc8c63fdc307f551ef99c588a3bd1a99ea03382fc082af1db992874184dc429022100fa013a0287b4907cfeb71ac57730251ee6e031d38c4a84c767d54ec3b9b069c1",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "d478e45e-34d": {
+    "payload": {
+      "doc_uuid": "d478e45e-34d7-4978-bbe8-3b6723141481",
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:07:18.106002+00:00",
+      "raw_sha256": "fc98c8d977e2a479293f34cc77d2c8fd68cd01d57c09ca41b9771070d30acbe2",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "fc98c8d977e2a479293f34cc77d2c8fd68cd01d57c09ca41b9771070d30acbe2",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "fc98c8d977e2a479293f34cc77d2c8fd68cd01d57c09ca41b9771070d30acbe2"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "5321cf17f8635a16292f809cdf4173bb22418200a26741a18d4bd8991f3aa1c5",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "439c47fda62fd49ec4b731bec6fe775748419c0b9b562032e3d4f2bd30cbb998",
+          "stream_sha256": "f463a49c72fcb8453c09da758afa9383931b599f5819884dd2c085e609314045",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T10:07:18.103883+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "1fbf19d9-1537-4547-a0ca-aacc9c57c1a5",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "aed59886c96c5cf3849f9ecc7fd7aae3bec380eb6d171cc109383ca05423d837",
+        "micro_kerning_shift_mm": 0.041,
+        "dispatched_at_utc": "2026-12-07T10:07:18.103883+00:00",
+        "expires_at_utc": "2026-12-08T10:07:18.103883+00:00"
+      }
+    },
+    "signature_hex": "3044022075cfacb694c0c6a3db261c5dd626e3160c18dd46e959ca7af7a8c3e09c148fe20220742931060a417b70c0fc52c3c379556a31aab3858164f1981701b644bacbefc9",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "2c629dfa-6db": {
+    "payload": {
+      "doc_uuid": "2c629dfa-6db5-42e3-adfe-37e51cc2d3e2",
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:14:45.394156+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "36c4924151ba0e03136193fb742bd9a820c778f01ab9b5b037a4f75277e94839",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "4a635c964147b5279245d0128eccc664b9b2fb64b4ab81469b90ab0d925bd688",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "304402205f9fad8495573e08784f6c5b77c69196b535f4e48f818c2cc9d6857b50a5264f02205eee042fccd6871dfe79149966008f26040707ac1df79d0febbdb1e779692471",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "b9c3bbdd-dbe": {
+    "payload": {
+      "doc_uuid": "b9c3bbdd-dbe9-4929-adaf-6706c75c2dc1",
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:14:51.537951+00:00",
+      "raw_sha256": "6cf7df40110af070b4fdafb7a2d8806ffed19545a3f55425e6bccf7f18fea4ef",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "6cf7df40110af070b4fdafb7a2d8806ffed19545a3f55425e6bccf7f18fea4ef",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "6cf7df40110af070b4fdafb7a2d8806ffed19545a3f55425e6bccf7f18fea4ef"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "811fb30415a89546c07539c23a9baab851ab08df018ea1519a82bae25d6dc700",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "3a2713a3a27f9398e61bd2ebba83fc2cd4a4c674a3e9d1d96ec694dff453b7a8",
+          "stream_sha256": "f0a5b2a02c169175920636d69c139868b55eaa619c75ea890bbbad98bb36b21f",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T10:14:51.535757+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "4a81bac6-80a3-402c-a163-8474f83cfd49",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "66810b80915a234c61165c8d968fbbaa8d5f8c14e6c7e1b3a03d6f57ddb270b8",
+        "micro_kerning_shift_mm": 0.02,
+        "dispatched_at_utc": "2026-12-07T10:14:51.535757+00:00",
+        "expires_at_utc": "2026-12-08T10:14:51.535757+00:00"
+      }
+    },
+    "signature_hex": "304502200c774bd3eee10389557120efe12e9a52d31e59356357a289c066b5a979b6b92402210081b554cf5636c4d017fc1c8c0c5168a6b5c86db62ab9eff472d114194521d624",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "800a8d8d-4ae": {
+    "payload": {
+      "doc_uuid": "800a8d8d-4aed-454f-9e57-da70ef98a392",
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-07T10:14:51.551223+00:00",
+      "raw_sha256": "af3ce5adb1a3ea2f7d8146874613619b896d80a317218935d7b9c94f6b2d5f91",
+      "byte_length": 1454,
+      "eof_count": 1,
+      "chunk_merkle_root": "af3ce5adb1a3ea2f7d8146874613619b896d80a317218935d7b9c94f6b2d5f91",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "af3ce5adb1a3ea2f7d8146874613619b896d80a317218935d7b9c94f6b2d5f91"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "5321cf17f8635a16292f809cdf4173bb22418200a26741a18d4bd8991f3aa1c5",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "439c47fda62fd49ec4b731bec6fe775748419c0b9b562032e3d4f2bd30cbb998",
+          "stream_sha256": "f463a49c72fcb8453c09da758afa9383931b599f5819884dd2c085e609314045",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "ea6d5ce1e046dbff2fdc4d818cd53bd620b724d341054aa7341ff2a7f08df47f",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "expires_at_utc": "2026-12-08T10:14:51.548729+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "bc4d46bb-a2f7-4744-9a01-d735c5055440",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "aed59886c96c5cf3849f9ecc7fd7aae3bec380eb6d171cc109383ca05423d837",
+        "micro_kerning_shift_mm": 0.041,
+        "dispatched_at_utc": "2026-12-07T10:14:51.548729+00:00",
+        "expires_at_utc": "2026-12-08T10:14:51.548729+00:00"
+      }
+    },
+    "signature_hex": "30450220171ff7dde52db6066ad77d71afe99466ffd20fdae92c0d0110b61426aa04a314022100d68e049fb7753330b0d9b59fa863539494e1a03e370cd86ad634781743686041",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1"
+  },
+  "af1544c6-c8a": {
+    "payload": {
+      "doc_uuid": "af1544c6-c8a0-4f3d-8a2e-727c4516158d",
+      "lineage_id": "33eb007a-2174-4fb8-998a-dceba4522acb",
+      "version": 1,
+      "revoked": false,
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:02:41.501088+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "412cf951830579a4217a424bbaf72388469d83cb755eaef43b66016901d16578",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "22dd429839834fda68d20ff1d0c31d97e54b7cc2a22dcdb8b259763d49529838",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "cbf2ca2b29f2b9b0a2dc764ee006ff881138bc20e5f3cb55f319525064a92b4b",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "canonical_stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b61326aa8d23a2c4952c53be7f67edb945adfe733c9ecf3173d47f6eff98d87d",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "canonical_stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "3045022100fa0ba958978558583a26e5db77804dec79b7ee62165817814e8665f83137a64602207e4d3bc3f8e308282cc717adbf1b2937a01000a632d57c5761de96ea078aadf9",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "531a2142-e4b": {
+    "payload": {
+      "doc_uuid": "531a2142-e4bf-42cb-a6a9-54b09d9af601",
+      "lineage_id": "c43663b9-cd99-42a8-959f-22aad933bf6c",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:02:45.544443+00:00",
+      "raw_sha256": "7b6610a28bf2d23bf25364b3f72f3a04fe3970549590f176f1c00f867cb7282a",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "7b6610a28bf2d23bf25364b3f72f3a04fe3970549590f176f1c00f867cb7282a",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "7b6610a28bf2d23bf25364b3f72f3a04fe3970549590f176f1c00f867cb7282a"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "e4c2eb9ec1a1ac1631e2fb29450a2ff35dc2737e88806e72629023649ea51bf4",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "71cbe8556f319ec18e740be7f77f82dfdaaeba0da8569a1beb6b9bc034be1f6a",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "60d3913cf28b27fb115040a040e5f9ccc14757ebfd2abdcb60f79bd0449351bb",
+          "stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "canonical_stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "c485ea637bd083706c5e7e62b8bbce789f3b56e62a3590c28862705978d77a4a",
+          "stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "canonical_stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:02:45.541909+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "3528ecb7-c970-4e39-9bfe-cd9c539fbc2a",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "6ecd38e37a3487c04be17d2370e87af38797aa27fca0685ec60ff448e032e2af",
+        "user_salt_id": "66810b80915a234c",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.015,
+            "dy_mm": 0.016
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.011
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:02:45.541909+00:00",
+        "expires_at_utc": "2026-12-09T05:02:45.541909+00:00"
+      }
+    },
+    "signature_hex": "3046022100d949365163ffba2cca295dca72e1c8c0caac39d736b4809ae91091e24eab2a570221009e9b86ceeac27acb5b4d8d7991156789e98df6e1e0cf41cd53f2740b5fdd9fac",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "c8df48c6-077": {
+    "payload": {
+      "doc_uuid": "c8df48c6-077d-4ca5-8925-90d0beb8121a",
+      "lineage_id": "c43663b9-cd99-42a8-959f-22aad933bf6c",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:02:45.556141+00:00",
+      "raw_sha256": "cd79463d76e0872f8f9594ab9bf7f5f09642338808c1c1076dfe55ea2c7cc6c4",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "cd79463d76e0872f8f9594ab9bf7f5f09642338808c1c1076dfe55ea2c7cc6c4",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "cd79463d76e0872f8f9594ab9bf7f5f09642338808c1c1076dfe55ea2c7cc6c4"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "951ea52db2df1535388ccb755b651a0d779d06209538bd4a4ba8d1702714a468",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "a579c8e2c1977e17af5d331b8c9c2e6761b417fcf29a618c1325d0db99574b82",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "57084cf7aa24b67c404145088417e1bdce9227c7dc19d4f6423603ef7bcd6c14",
+          "stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "canonical_stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b2b1bab433dcd56155f19e90d0ea09d8f20bdcdad9fd191c1e18b3881e8f223d",
+          "stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "canonical_stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:02:45.554004+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "97a841d2-d9f7-402e-8d33-9a3935207579",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "b719c55944290f75a311ab66121de32885819aed71a91c1a32107dff0786f453",
+        "user_salt_id": "aed59886c96c5cf3",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.035,
+            "dy_mm": 0.017
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.012
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:02:45.554004+00:00",
+        "expires_at_utc": "2026-12-09T05:02:45.554004+00:00"
+      }
+    },
+    "signature_hex": "30460221009f18f9db5d5297dc363c1e344cb3201430df3d44570c3c78cc3da6c8b2f87e46022100f59767cdb92b2d1f5396e04f58862bca3fbbbb20a74ab7196ce7e2735f382212",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "191c22bf-ff7": {
+    "payload": {
+      "doc_uuid": "191c22bf-ff7f-4e19-8678-936b25f00fd9",
+      "lineage_id": "950a52f6-b20c-479d-b429-3c044260ce2e",
+      "version": 1,
+      "revoked": false,
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:12:38.318222+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "412cf951830579a4217a424bbaf72388469d83cb755eaef43b66016901d16578",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "22dd429839834fda68d20ff1d0c31d97e54b7cc2a22dcdb8b259763d49529838",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "cbf2ca2b29f2b9b0a2dc764ee006ff881138bc20e5f3cb55f319525064a92b4b",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "canonical_stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b61326aa8d23a2c4952c53be7f67edb945adfe733c9ecf3173d47f6eff98d87d",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "canonical_stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "30450221009fce8b43551e8243403e56186aa19c71c9221f79e48364e5646635b085dcd24f02207064a4a64e7507e9c47e327129cfb3b9170f2ad790534c35d7d2bf818e159f08",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "624e3937-a96": {
+    "payload": {
+      "doc_uuid": "624e3937-a968-4616-998f-8de30d71fce8",
+      "lineage_id": "0ce96869-3a99-4f77-89e1-e394b06c24b6",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:12:42.078389+00:00",
+      "raw_sha256": "234357d7b2c513263a5c91413aeccd326704e21ddcd3b6ab0eba0fac002cf7d3",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "234357d7b2c513263a5c91413aeccd326704e21ddcd3b6ab0eba0fac002cf7d3",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "234357d7b2c513263a5c91413aeccd326704e21ddcd3b6ab0eba0fac002cf7d3"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "e4c2eb9ec1a1ac1631e2fb29450a2ff35dc2737e88806e72629023649ea51bf4",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "71cbe8556f319ec18e740be7f77f82dfdaaeba0da8569a1beb6b9bc034be1f6a",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "60d3913cf28b27fb115040a040e5f9ccc14757ebfd2abdcb60f79bd0449351bb",
+          "stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "canonical_stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "c485ea637bd083706c5e7e62b8bbce789f3b56e62a3590c28862705978d77a4a",
+          "stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "canonical_stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:12:42.076015+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "79edf4d9-0d4a-4176-b770-37e3ce7857e1",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "6ecd38e37a3487c04be17d2370e87af38797aa27fca0685ec60ff448e032e2af",
+        "user_salt_id": "66810b80915a234c",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.015,
+            "dy_mm": 0.016
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.011
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:12:42.076015+00:00",
+        "expires_at_utc": "2026-12-09T05:12:42.076015+00:00"
+      }
+    },
+    "signature_hex": "3046022100bb47132debb545890f96c6a2d2100d53391b6a2f3826ca3de21ede1778960c5c022100b3153506dabab361ca854cbf5e18a70b4d2b355339a695ae49282ce89bd4fcaa",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "3f50565e-809": {
+    "payload": {
+      "doc_uuid": "3f50565e-809f-4c75-ac8c-54ed18dbddfd",
+      "lineage_id": "0ce96869-3a99-4f77-89e1-e394b06c24b6",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:12:42.090653+00:00",
+      "raw_sha256": "010bf75379c765a7014709ac3df9cc77713dc041e6878bc36b64d3198e38466d",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "010bf75379c765a7014709ac3df9cc77713dc041e6878bc36b64d3198e38466d",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "010bf75379c765a7014709ac3df9cc77713dc041e6878bc36b64d3198e38466d"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "951ea52db2df1535388ccb755b651a0d779d06209538bd4a4ba8d1702714a468",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "a579c8e2c1977e17af5d331b8c9c2e6761b417fcf29a618c1325d0db99574b82",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "57084cf7aa24b67c404145088417e1bdce9227c7dc19d4f6423603ef7bcd6c14",
+          "stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "canonical_stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b2b1bab433dcd56155f19e90d0ea09d8f20bdcdad9fd191c1e18b3881e8f223d",
+          "stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "canonical_stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:12:42.088356+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "5cdd5685-aa34-4879-afde-b2249762a699",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "b719c55944290f75a311ab66121de32885819aed71a91c1a32107dff0786f453",
+        "user_salt_id": "aed59886c96c5cf3",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.035,
+            "dy_mm": 0.017
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.012
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:12:42.088356+00:00",
+        "expires_at_utc": "2026-12-09T05:12:42.088356+00:00"
+      }
+    },
+    "signature_hex": "3046022100862628ee5d51776cc7d27b4ea67899ad1a3a9173307338bca2de026a06a24a28022100f41454fb0175c9632e00094af6577da6d91f305d952a8df3628643360c03620e",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "947ecf56-c74": {
+    "payload": {
+      "doc_uuid": "947ecf56-c743-4cc7-95f9-1f8b57bf1baf",
+      "lineage_id": "0c09a566-06bf-4586-911b-1d5312794c81",
+      "version": 1,
+      "revoked": false,
+      "filename": "contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:18:48.985971+00:00",
+      "raw_sha256": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "byte_length": 1185,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "50aeaea793a0744f31e07ae92d6a787984611e960062c90fa62a1a95844b1282"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "412cf951830579a4217a424bbaf72388469d83cb755eaef43b66016901d16578",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "22dd429839834fda68d20ff1d0c31d97e54b7cc2a22dcdb8b259763d49529838",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "cbf2ca2b29f2b9b0a2dc764ee006ff881138bc20e5f3cb55f319525064a92b4b",
+          "stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "canonical_stream_sha256": "6b1d209f82e695550a7acfdea79bb148c06e282523166fb9f296f7ec4d592e40",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b61326aa8d23a2c4952c53be7f67edb945adfe733c9ecf3173d47f6eff98d87d",
+          "stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "canonical_stream_sha256": "e99f28784ea9571f89fe334d35609d9fde254688918567e5c601df14c86c8c5d",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": null
+      },
+      "distribution": {
+        "mode": "MASTER_ORIGINAL"
+      }
+    },
+    "signature_hex": "304502204696b9e931f9ccf50b34610b8bb3fa65d3eb8d791d3ca7cd1a6a663ce0895228022100f254aa8efb7fa03e7042d5838ecb4c4db2c8984ee2ab4c8b52c04240b39b98c5",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "b484f436-652": {
+    "payload": {
+      "doc_uuid": "b484f436-6523-4ada-8ba3-c8cbfc27c921",
+      "lineage_id": "049934ce-e2b2-40d1-bf2a-b012101a7a24",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Alice_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:18:52.141491+00:00",
+      "raw_sha256": "9404bb959e116187625885e638a162c33c18055778746eba33521e14cfb0a94e",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "9404bb959e116187625885e638a162c33c18055778746eba33521e14cfb0a94e",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "9404bb959e116187625885e638a162c33c18055778746eba33521e14cfb0a94e"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "e4c2eb9ec1a1ac1631e2fb29450a2ff35dc2737e88806e72629023649ea51bf4",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "71cbe8556f319ec18e740be7f77f82dfdaaeba0da8569a1beb6b9bc034be1f6a",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "60d3913cf28b27fb115040a040e5f9ccc14757ebfd2abdcb60f79bd0449351bb",
+          "stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "canonical_stream_sha256": "03b9a8594f66d84c7450ae42db6cd4659f48d018f0b8433beaf80922e6418af4",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "c485ea637bd083706c5e7e62b8bbce789f3b56e62a3590c28862705978d77a4a",
+          "stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "canonical_stream_sha256": "d0c2c5fb301a4b80ec33dbd0c2d4280be8296b6465af2fc06e0aaa0b7b787424",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:18:52.139194+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "398d65ef-ccec-4f81-b958-dc5f08f30556",
+        "recipient_label": "Recipient_Alice",
+        "recipient_blind_hash": "6ecd38e37a3487c04be17d2370e87af38797aa27fca0685ec60ff448e032e2af",
+        "user_salt_id": "66810b80915a234c",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.015,
+            "dy_mm": 0.016
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.011
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:18:52.139194+00:00",
+        "expires_at_utc": "2026-12-09T05:18:52.139194+00:00"
+      }
+    },
+    "signature_hex": "3046022100fe62e093bc68bf46620be0306fbaebd1d96dfbe3f350ed5bfd222d717c3d420f02210092512d5a1ea9431a942469607a0853b1d3634d16a961eb015d4aebb3ef42b574",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  },
+  "6d1d43f4-edf": {
+    "payload": {
+      "doc_uuid": "6d1d43f4-edfe-470f-93b2-bf8e5efb9ae8",
+      "lineage_id": "049934ce-e2b2-40d1-bf2a-b012101a7a24",
+      "version": 1,
+      "revoked": false,
+      "filename": "Recipient_Bob_contract_original.pdf",
+      "issued_at_utc": "2026-12-08T05:18:52.154386+00:00",
+      "raw_sha256": "7c0c9e89049356b87f10bfcd320af5cc36a8c42304318233b80ffe65f56a522c",
+      "byte_length": 1574,
+      "eof_count": 1,
+      "active_triggers": [],
+      "chunk_merkle_root": "7c0c9e89049356b87f10bfcd320af5cc36a8c42304318233b80ffe65f56a522c",
+      "chunk_size": 65536,
+      "chunk_leaf_hashes": [
+        "7c0c9e89049356b87f10bfcd320af5cc36a8c42304318233b80ffe65f56a522c"
+      ],
+      "page_merkle_root": "adf1095b6583453a28c4efb159cd8119b7622e5ade9fd919afeb63ba86df6460",
+      "geometry_merkle_root": "951ea52db2df1535388ccb755b651a0d779d06209538bd4a4ba8d1702714a468",
+      "font_merkle_root": "d4590950baecf37e691584e07185fd7980a6349533fb11cb404f989388a1026f",
+      "semantic_merkle_root": "a579c8e2c1977e17af5d331b8c9c2e6761b417fcf29a618c1325d0db99574b82",
+      "exact_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "norm_content_sha256": "c4f387f84fc9b241793b59b1627bb53c5c3fe355226f285855d59c0da09691c4",
+      "page_count": 2,
+      "pages": [
+        {
+          "page": 1,
+          "exact_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "norm_text_sha256": "bce8e59a4a6536c2858d1987d1cfd0e07f90d751501727297263d6bd17c67ba3",
+          "geometry_sha256": "57084cf7aa24b67c404145088417e1bdce9227c7dc19d4f6423603ef7bcd6c14",
+          "stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "canonical_stream_sha256": "341bfc981bfec843c0406d6393aa0cf6a9a80e2a189585fc2a07d65806b924a2",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [],
+          "exact_text": "Page 1: Service Agreement between Alice and Bob."
+        },
+        {
+          "page": 2,
+          "exact_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "norm_text_sha256": "9202ee3c06e9ece4eb551f7ac2b8ad2b433580eba838a0dbac327408776f393c",
+          "geometry_sha256": "b2b1bab433dcd56155f19e90d0ea09d8f20bdcdad9fd191c1e18b3881e8f223d",
+          "stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "canonical_stream_sha256": "d391277edf9f8ddeae1e31aa3956c6b469b843fa23a1e2c5404a2b012ae5b197",
+          "font_sha256": "03142b768569bbae434a138f7cdec30bfb8e950aa17dc54e753adb2739f8fc42",
+          "xobj_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "raster_sha256": "N/A",
+          "fonts": [
+            "/F1:/Helvetica:/Type1:Default"
+          ],
+          "widgets": [
+            {
+              "name": "/ClientSignatureBox",
+              "subtype": "/Widget",
+              "field_type": "/Sig",
+              "rect_pt": [
+                141.7323,
+                283.4646,
+                311.811,
+                340.1575
+              ],
+              "rect_mm": [
+                50.0,
+                100.0,
+                110.0,
+                120.0
+              ]
+            }
+          ],
+          "exact_text": "Page 2: Total payable amount is USD 5,000."
+        }
+      ],
+      "owner_permissions": {
+        "allow_text_edit": false,
+        "allow_whitespace_or_format_shift": false,
+        "allow_signature_box_move": false,
+        "max_position_drift_mm": 0.0,
+        "allow_incremental_append": false,
+        "allow_gateway_reserialization": true,
+        "block_active_scripts": true,
+        "expires_at_utc": "2026-12-09T05:18:52.152430+00:00"
+      },
+      "distribution": {
+        "mode": "RECIPIENT_TRACKED_COPY",
+        "distribution_id": "8d32bb17-3490-4c35-87c3-ef5f9c6059a1",
+        "recipient_label": "Recipient_Bob",
+        "recipient_blind_hash": "b719c55944290f75a311ab66121de32885819aed71a91c1a32107dff0786f453",
+        "user_salt_id": "aed59886c96c5cf3",
+        "micro_kerning_shifts": [
+          {
+            "page": 1,
+            "dx_mm": 0.035,
+            "dy_mm": 0.017
+          },
+          {
+            "page": 2,
+            "dx_mm": 0.012,
+            "dy_mm": 0.012
+          }
+        ],
+        "dispatched_at_utc": "2026-12-08T05:18:52.152430+00:00",
+        "expires_at_utc": "2026-12-09T05:18:52.152430+00:00"
+      }
+    },
+    "signature_hex": "3046022100ce7305529279556a4a9e6b3c36b1889f1d67c5391987a570b267200f058535e7022100cfaa4962be3863817f944a90b581e37d489ac356c5baaed0a9f8a307d6172d81",
+    "algorithm": "SHA256 + MERKLE + ECDSA-SECP256K1 (KMS-READY)"
+  }
+}
